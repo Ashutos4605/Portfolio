@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ashutosh  | Creative Frontend Developer & AI/ML Student</title>
+    <meta
+      name="description"
+      content="Portfolio of Ashutosh, B.Tech AI & ML Student and Creative Frontend Developer. Designing sleek, interactive web experiences and solving complex problems with clean code."
+    />
+    <meta
+      name="keywords"
+      content="Ashutosh , Frontend Developer, AI/ML, Portfolio, GSAP, Web Development, Creative Developer, React"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200..800&family=JetBrains+Mono:wght@100..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <canvas id="warp-canvas" class="warp-canvas"></canvas>
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-glow" id="cursor-glow"></div>
+    <header class="header">
+      <nav class="nav-container">
+        <a href="#home" class="logo-link magnetic-item">
+          <span class="logo-text">AY</span>
+        </a>
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#about" class="nav-link-item magnetic-item">About</a>
+          <a href="#works" class="nav-link-item magnetic-item">Works</a>
+          <a href="#journey" class="nav-link-item magnetic-item">Journey</a>
+          <a href="#tech" class="nav-link-item magnetic-item">Skills</a>
+          <a href="#contact" class="nav-link-item magnetic-item">Contact</a>
+        </div>
+        <button
+          id="sound-toggle-btn"
+          class="sound-toggle-btn magnetic-item"
+          title="Toggle Micro Audio FX"
+        >
+          <span class="sound-icon">&#128266;</span>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-bg-shapes">
+          <span class="hero-bg-shape shape-one"></span>
+          <span class="hero-bg-shape shape-two"></span>
+          <span class="hero-bg-shape shape-three"></span>
+        </div>
+        <div class="hero-content">
+          <div class="hero-eyebrow-wrapper">
+            <span class="hero-eyebrow"
+              >Creative Frontend Developer • AI & ML Student</span
+            >
+          </div>
+          <h1 class="hero-title" id="hero-title">
+            <span class="word-split">Ashutosh</span>
+          </h1>
+          <p class="hero-tagline">
+            Engineering high-performance web applications, leveraging neural
+            networks and interactive animations to build digital products that
+            feel alive.
+          </p>
+          <div class="hero-cta">
+            <a href="#works" class="btn btn-primary magnetic-item"
+              >Explore Projects</a
+            >
+            <a href="#contact" class="btn btn-secondary magnetic-item"
+              >Get in touch</a
+            >
+          </div>
+        </div>
+        <div class="scroll-indicator">
+          <div class="mouse-icon">
+            <span class="mouse-wheel"></span>
+          </div>
+          <span class="scroll-text">Scroll Down</span>
+        </div>
+      </section>
+      <section class="about" id="about">
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-num">01 /</span>
+            <h2 class="section-title">About Me</h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-text-col">
+              <p class="reveal-text">
+                I am a B.Tech Artificial Intelligence and Machine Learning
+                student passionate about bridging the gap between intelligent
+                algorithms and stunning user interfaces.
+              </p>
+              <p class="reveal-text">
+                I specialize in designing and engineering high-performance web
+                applications, using modern frameworks and advanced animation
+                engines like GSAP to craft immersive, digital experiences.
+              </p>
+            </div>
+            <div class="about-stats-col">
+              <div class="stat-card">
+                <span class="stat-num">AI/ML</span>
+                <span class="stat-label">B.Tech Specialization</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">5+</span>
+                <span class="stat-label">Core Technologies</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="works-pin" id="works">
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-num">02 /</span>
+            <h2 class="section-title">Selected Works</h2>
+          </div>
+          <p class="works-intro-desc">
+            A curated showcase of dynamic web interfaces, algorithmic
+            experiments, and technical projects.
+          </p>
+          <div class="projects-grid">
+            <div class="project-card tilt-card magnetic-card">
+              <div class="card-glare"></div>
+              <div class="project-img-container">
+                <div class="project-overlay"></div>
+                <img
+                  src="./assets/1.png"
+                  alt="Task Manager Dashboard"
+                  class="project-img"
+                />
+              </div>
+              <div class="project-info">
+                <span class="project-num">01</span>
+                <h3 class="project-name">Task Manager 2.0</h3>
+                <p class="project-desc">
+                  Modern productivity hub with daily goals, planner, and
+                  dashboard analytics optimized for task-focused workflows.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Dashboard UI</span>
+                  <span class="tag">Productivity</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/Ashutos4605/Tasks/tree/main/Assignment-9%20Task%20Manager%202.0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Source</a
+                  >
+                  <a
+                    href="https://taskmanager20-kappa.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live Demo</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="project-card tilt-card magnetic-card">
+              <div class="card-glare"></div>
+              <div class="project-img-container">
+                <div class="project-overlay"></div>
+                <img
+                  src="./assets/11.png"
+                  alt="FinTrack Dashboard"
+                  class="project-img"
+                />
+              </div>
+              <div class="project-info">
+                <span class="project-num">02</span>
+                <h3 class="project-name">FinTrack Task</h3>
+                <p class="project-desc">
+                  Finance-focused task dashboard with real-time balance
+                  tracking, expense categories, and productivity-driven
+                  budgeting features.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Finance UI</span>
+                  <span class="tag">Dark Mode</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/Ashutos4605/Tasks/tree/main/Assignment-7%20FinTrack%20Task"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Source</a
+                  >
+                  <a
+                    href="https://tasks-ku9g.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live Demo</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="journey" id="journey">
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-num">03 /</span>
+            <h2 class="section-title">Journey &<br />Milestones</h2>
+          </div>
+          <p class="section-desc">
+            A chronological timeline of my academic growth, technical
+            experience, and project milestones.
+          </p>
+          <div class="timeline-container">
+            <div class="timeline-line">
+              <div class="timeline-line-fill"></div>
+            </div>
+            <div class="timeline-items">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content tilt-card magnetic-card">
+                  <div class="card-glare"></div>
+                  <span class="timeline-date">2024 - 2028</span>
+                  <h3 class="timeline-title">
+                    B.Tech Artificial Intelligence & Machine Learning
+                  </h3>
+                  <p class="timeline-desc">
+                    Studying at Graphic Era Hill University, Bhimtal,
+                    Uttarakhand. Focusing on Neural Networks, Computer Vision,
+                    Algorithm Design, and modern software architecture.
+                  </p>
+                  <div class="timeline-tags">
+                    <span class="tag">AI / ML</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">University Research</span>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content tilt-card magnetic-card">
+                  <div class="card-glare"></div>
+                  <span class="timeline-date">2024</span>
+                  <h3 class="timeline-title">
+                    Full-Stack & Web Performance Engineering
+                  </h3>
+                  <p class="timeline-desc">
+                    Learning full-stack development through Sheryians Coding
+                    School, mastering interactive web design, GSAP animations,
+                    and React-driven application workflows.
+                  </p>
+                  <div class="timeline-tags">
+                    <span class="tag">React</span>
+                    <span class="tag">GSAP</span>
+                    <span class="tag">Sheryians</span>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content tilt-card magnetic-card">
+                  <div class="card-glare"></div>
+                  <span class="timeline-date">2025 - 2026</span>
+                  <h3 class="timeline-title">
+                    Production Web Apps & Systems Engineering
+                  </h3>
+                  <p class="timeline-desc">
+                    Developed Neural Simulators, Financial Tracking Dashboards,
+                    and Quant Analytics suites integrated with C++ algorithms
+                    and live WebSockets.
+                  </p>
+                  <div class="timeline-tags">
+                    <span class="tag">Neural Sims</span>
+                    <span class="tag">C++ Systems</span>
+                    <span class="tag">TypeScript</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+      <section class="tech" id="tech">
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-num">04 /</span>
+            <h2 class="section-title">Tech Stack</h2>
+          </div>
+          <p class="section-desc">
+            Languages, libraries, and frameworks I use to craft functional
+            digital applications.
+          </p>
+          <div class="stack-grid">
+            <div class="stack-card tilt-card magnetic-card" data-tech="React">
+              <div class="card-glare"></div>
+              <div class="stack-icon-wrapper">
+                <img src="./assets/react.png" alt="React logo" />
+              </div>
+              <h3 class="stack-title">React</h3>
+              <p class="stack-desc">
+                Building component-driven scalable single-page applications and
+                interactive state systems.
+              </p>
+            </div>
+            <div
+              class="stack-card tilt-card magnetic-card"
+              data-tech="TypeScript"
+            >
+              <div class="card-glare"></div>
+              <div class="stack-icon-wrapper">
+                <img
+                  src="./assets/TYPE SCRIPT LOGO.webp"
+                  alt="TypeScript logo"
+                />
+              </div>
+              <h3 class="stack-title">TypeScript</h3>
+              <p class="stack-desc">
+                Developing structured, type-safe, and self-documenting
+                application logic.
+              </p>
+            </div>
+            <div class="stack-card tilt-card magnetic-card" data-tech="C++">
+              <div class="card-glare"></div>
+              <div class="stack-icon-wrapper">
+                <img src="./assets/cpp_logo.png" alt="C++ logo" />
+              </div>
+              <h3 class="stack-title">C++</h3>
+              <p class="stack-desc">
+                Optimizing speed-critical low-level algorithms, data
+                calculations, and back-end logic.
+              </p>
+            </div>
+            <div
+              class="stack-card tilt-card magnetic-card"
+              data-tech="JavaScript"
+            >
+              <div class="card-glare"></div>
+              <div class="stack-icon-wrapper">
+                <img src="./assets/js.png" alt="JavaScript logo" />
+              </div>
+              <h3 class="stack-title">JavaScript (ES6+)</h3>
+              <p class="stack-desc">
+                Coding advanced client-side interactivity, asynchronous
+                operations, and modular scripts.
+              </p>
+            </div>
+            <div
+              class="stack-card tilt-card magnetic-card"
+              data-tech="TailwindCSS"
+            >
+              <div class="card-glare"></div>
+              <div class="stack-icon-wrapper">
+                <img src="./assets/tw.png" alt="Tailwind CSS logo" />
+              </div>
+              <h3 class="stack-title">Tailwind CSS</h3>
+              <p class="stack-desc">
+                Implementing fast, modern utility-first stylesheet layouts with
+                precise custom tokens.
+              </p>
+            </div>
+            <div class="stack-card tilt-card magnetic-card" data-tech="AI/ML">
+              <div class="card-glare"></div>
+              <div class="stack-icon-wrapper">
+                <span>AI</span>
+              </div>
+              <h3 class="stack-title">AI / ML</h3>
+              <p class="stack-desc">
+                Designing machine learning workflows, model prototypes, and
+                intelligent data-driven interfaces.
+              </p>
+            </div>
+            <div class="stack-card tilt-card magnetic-card" data-tech="Python">
+              <div class="card-glare"></div>
+              <div class="stack-icon-wrapper">
+                <span>Py</span>
+              </div>
+              <h3 class="stack-title">Python</h3>
+              <p class="stack-desc">
+                Leveraging Python for data analysis, model training, and
+                scripting automation across AI projects.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="contact" id="contact">
+        <div class="contact-bg-glow"></div>
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-num">05 /</span>
+            <h2 class="section-title">Let's Build<br />Something Together</h2>
+          </div>
+          <p class="contact-desc">
+            I am actively seeking B.Tech internships, frontend engineering
+            roles, or collaborative development projects. Let's bring your
+            concepts to life.
+          </p>
+          <div class="contact-cta-wrapper">
+            <a
+              href="mailto:ashutoshyad7080@gmail.com"
+              class="magnetic-btn-wrap"
+              id="magnetic-email-btn"
+            >
+              <span class="magnetic-btn-circle"></span>
+              <span class="magnetic-btn-text">Get in Touch</span>
+            </a>
+            <div class="contact-email-text">
+              <a href="mailto:ashutoshyad7080@gmail.com" class="email-link">ashutoshyad7080@gmail.com</a>
+            </div>
+          </div>
+          <footer class="footer-bottom">
+            <div class="footer-socials">
+              <a
+                href="https://github.com/Ashutos4605"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link magnetic-item"
+                >Github</a
+              >
+              <a
+                href="https://www.linkedin.com/in/ashutosh-yadav-625349326/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link magnetic-item"
+                >LinkedIn</a
+              >
+
+            </div>
+            <p class="copyright">
+              &copy; 2026 Ashutosh Yadav. Designed & Developed from scratch.❤️
+            </p>
+          </footer>
+        </div>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
